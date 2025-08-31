@@ -1,0 +1,19 @@
+.container{
+    display: flex;
+    
+}
+.box{
+    height: 150px;
+    width: 150px;
+    font-size: medium;
+    text-align: center;
+}
+ #username{
+    background-color: aqua;
+ }
+ #box2{
+    background-color: cyan;
+ }
+ #date{
+    background-color: aquamarine;
+ }
